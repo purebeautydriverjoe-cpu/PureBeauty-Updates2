@@ -1,8 +1,9 @@
 
 {
+  "version": "1.0.2",
   "versionCode": 102,
   "versionName": "1.0.2",
   "downloadUrl": "https://github.com/purebeautydriverjoe-cpu/PureBeauty-Updates2/releases/download/1.0.2/Pure_1update.apk",
-  "releaseNotes": "Version 1.0.2\n- Improved app performance\n- Bug fixes and improvements",
+  "releaseNotes": "Version 1.0.2 - Improved performance and bug fixes",
   "forceUpdate": false
 }
