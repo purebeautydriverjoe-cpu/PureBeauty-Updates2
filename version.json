@@ -3,7 +3,7 @@
   "version": "1.0.2",
   "versionCode": 3,
   "versionName": "1.0.2",
-  "htmlUrl": "YOUR_HTML_FILE_URL",
-  "notes": "PureBeauty Driver 1.0.2 - HTML update",
+  "apk": "https://github.com/purebeautydriverjoe-cpu/PureBeauty-Updates2/releases/download/V1.0.2/Pure_1.1.apk",
+  "notes": "PureBeauty Driver 1.0.2 - Improvements and bug fixes",
   "forceUpdate": false
 }
