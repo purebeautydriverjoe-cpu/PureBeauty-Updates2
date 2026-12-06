@@ -2,6 +2,8 @@
 {
   "version": "1.0.2",
   "versionCode": 2,
-  "apk": "https://github.com/purebeautydriverjoe-cpu/PureBeauty-Updates2/releases/download/V1.0.1/Pure_2.apk",
-  "notes": "Pure Beauty Farms version 1.0.2 update"
+  "versionName": "1.0.2",
+  "apk": "https://github.com/purebeautydriverjoe-cpu/PureBeauty-Updates2/releases/download/V1.0.2/Pure_1.1.apk",
+  "notes": "Version 1.0.2 - Improvements and bug fixes",
+  "forceUpdate": false
 }
